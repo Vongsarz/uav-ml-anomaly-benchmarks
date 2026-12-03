@@ -1,0 +1,5 @@
+Model,Precision,Recall,Test_F1,PR-AUC,ROC-AUC,Flight_ROC_AUC,Train_F1,Overfit_Fark,Train_s,Infer_ms_1k
+Random Forest (Varsayılan),0.9938,0.8559,0.9197,0.9979,0.999,1.0,0.9992,0.0795,1.311,80.83
+Random Forest (Optimize),0.978,0.8485,0.9087,0.9942,0.9971,1.0,0.9868,0.0782,1.75,103.11
+HistGBM (Varsayılan),0.9941,0.8962,0.9426,0.9988,0.9994,1.0,1.0,0.0574,4.218,11.64
+HistGBM (Optimize),0.9931,0.9206,0.9555,0.9986,0.9993,1.0,1.0,0.0445,4.487,12.75
