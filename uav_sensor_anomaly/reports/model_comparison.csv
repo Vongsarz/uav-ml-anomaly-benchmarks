@@ -1,0 +1,9 @@
+Model,Tip,Accuracy,Precision,Recall,F1,ROC-AUC,PR-AUC,Train_F1,Overfit_Fark,Train_s,Infer_ms_1k
+Local Outlier Factor,Unsupervised,0.955,0.515,1.0,0.6798,1.0,1.0,0.6955,0.0157,0.229,49.29
+HistGradientBoosting,Supervised,0.9997,1.0,0.9942,0.9971,1.0,1.0,1.0,0.0029,6.286,8.17
+One-Class SVM,Unsupervised,0.9419,0.4514,1.0,0.6221,1.0,0.9998,0.6596,0.0376,0.342,89.75
+SVM (RBF),Supervised,0.9997,1.0,0.9942,0.9971,1.0,0.9998,0.9987,0.0016,0.175,54.89
+Random Forest,Supervised,0.9878,1.0,0.7442,0.8533,1.0,0.9995,1.0,0.1467,1.305,54.39
+Logistic Regression,Supervised,0.9819,0.8242,0.7907,0.8071,0.9828,0.8761,0.9314,0.1243,0.075,1.75
+Isolation Forest,Unsupervised,0.9258,0.2727,0.3314,0.2992,0.874,0.2091,0.3609,0.0617,0.663,39.28
+Dummy (Most Frequent),Baseline,0.9522,0.0,0.0,0.0,0.5,0.0478,0.0,0.0,0.001,0.09
