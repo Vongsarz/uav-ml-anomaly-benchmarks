@@ -1,0 +1,9 @@
+Model,Tip,Accuracy,Precision,Recall,F1,ROC-AUC,PR-AUC,Flight_ROC_AUC,Train_F1,Overfit_Fark,Train_s,Infer_ms_1k
+Random Forest,Supervised,0.913,0.9822,0.7606,0.8573,0.9954,0.991,1.0,0.9995,0.1422,1.313,67.24
+HistGradientBoosting,Supervised,0.8886,0.8302,0.8496,0.8398,0.9744,0.9497,1.0,1.0,0.1602,3.742,8.95
+Local Outlier Factor,Unsupervised,0.7362,0.6599,0.4788,0.5549,0.8005,0.7208,1.0,0.7034,0.1484,0.236,37.0
+Logistic Regression,Supervised,0.758,0.6541,0.6271,0.6403,0.7823,0.6659,0.92,0.7541,0.1138,0.107,2.01
+SVM (RBF),Supervised,0.7369,0.9955,0.2352,0.3805,0.735,0.6042,0.88,0.6664,0.286,1.49,686.68
+One-Class SVM,Unsupervised,0.6477,0.4758,0.25,0.3278,0.6866,0.5927,0.76,0.7789,0.4512,0.111,55.11
+Isolation Forest,Unsupervised,0.6739,0.587,0.1716,0.2656,0.4075,0.4195,0.4,0.4502,0.1846,0.821,50.7
+Dummy (Most Frequent),Baseline,0.6565,0.0,0.0,0.0,0.5,0.3435,0.5,0.0,0.0,0.002,0.11
